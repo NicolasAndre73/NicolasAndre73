@@ -1,0 +1,47 @@
+<div align="center">
+
+# Oi, eu sou o Nícolas 👋
+
+**Dev Full Stack** em Salinas, MG · Sistemas de Informação no IFNMG · dev na GAFIT
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-nicolasandre73-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nicolasandre73/)
+[![Antrax](https://img.shields.io/badge/Antrax-antrax.app.br-7C3AED)](https://antrax.app.br)
+
+</div>
+
+---
+
+## 🚀 O que eu construo
+
+### [Antrax](https://antrax.app.br)
+Plataforma de comunidades em tempo real, no ar e com usuários: servidores, canais de texto e voz, chamadas com câmera e compartilhamento de tela, DMs, amigos e uma Home social com posts e seguidores. Tem app desktop (Electron).
+
+`Laravel 13` `React` `TypeScript` `PostgreSQL` `Redis` `Reverb (WebSocket)` `LiveKit (WebRTC)` `Docker`
+
+> Código privado. Arquitetura e decisões de engenharia na [vitrine do projeto](https://github.com/NicolasAndre73/antrax-showcase).
+
+### [Exodus](https://github.com/NicolasAndre73/exodus)
+Transforma o celular num controle remoto do PC: play/pause, volume, pular abertura, timer para desligar. Servidor leve em Go no Windows, protegido por PIN.
+
+`Go` `Laravel Go` `TypeScript` `Win32 API`
+
+---
+
+## 🧰 Stack
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
+
+---
+
+## 📫 Contato
+
+Aberto a oportunidades. Me chama no [LinkedIn](https://www.linkedin.com/in/nicolasandre73/).
