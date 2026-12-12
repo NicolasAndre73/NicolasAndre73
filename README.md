@@ -20,11 +20,6 @@ Plataforma de comunidades em tempo real, no ar e com usuários: servidores, cana
 
 > Código privado. Arquitetura e decisões de engenharia na [vitrine do projeto](https://github.com/NicolasAndre73/antrax-showcase).
 
-### [Exodus](https://github.com/NicolasAndre73/exodus)
-Transforma o celular num controle remoto do PC: play/pause, volume, pular abertura, timer para desligar. Servidor leve em Go no Windows, protegido por PIN.
-
-`Go` `Laravel Go` `TypeScript` `Win32 API`
-
 ---
 
 ## 🧰 Stack
