@@ -11,6 +11,17 @@
 
 ---
 
+## 💼 Experiência
+
+### GAFIT · Desenvolvedor Full Stack · 2025 – atual
+Trabalho no **GUGS**, sistema de logística para entregas com motoboys.
+
+- Integrei o GUGS com as plataformas de pedidos **Anota AI** e **xMenu**: os pedidos dessas plataformas entram direto na logística de entrega.
+- Fiz contribuições significativas no **sistema de pagamentos**.
+- Estou recriando o sistema legado junto com a equipe, numa versão nova mais segura e mais rápida.
+
+---
+
 ## 🚀 O que eu construo
 
 ### [Antrax](https://antrax.app.br)
