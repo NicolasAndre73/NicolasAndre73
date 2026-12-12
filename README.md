@@ -17,7 +17,7 @@
 Trabalho no **GUGS**, sistema de logística para entregas com motoboys.
 
 - Integrei o GUGS com as plataformas de pedidos **Anota AI** e **xMenu**: os pedidos dessas plataformas entram direto na logística de entrega.
-- Fiz contribuições significativas no **sistema de pagamentos**.
+- Fiz contribuições significativas no **sistema de pagamentos**, com o pagamento avulso integrado ao gateway da **Efí**.
 - Estou recriando o sistema legado junto com a equipe, numa versão nova mais segura e mais rápida.
 
 ---
